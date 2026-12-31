@@ -1,0 +1,100 @@
+[
+	{
+		"id": "MuyvmtbOG7",
+		"name": "Ski Trip 2027 T-Shirt",
+		"price": 50.0,
+		"image": "/src/lib/assets/products/tshirt.jpg",
+		"sizes": [
+			{
+				"id": "Vp53jQd5sd",
+				"text": "XS"
+			},
+			{
+				"id": "10HHUOCQwJ",
+				"text": "S"
+			},
+			{
+				"id": "nQt45GsDrZ",
+				"text": "M"
+			},
+			{
+				"id": "0qcFAwkv0X",
+				"text": "L"
+			},
+			{
+				"id": "HiIgfSUUF2",
+				"text": "XL"
+			},
+			{
+				"id": "QKhDAMAGUM",
+				"text": "2XL"
+			},
+			{
+				"id": "8TsI3BLkjc",
+				"text": "3XL"
+			}
+		],
+		"details": [
+			{
+				"summary": "Product Info",
+				"html": "<p>100% Cotton<br/>460gsm, Brushed Terry<br/>Vintage Washed <br/>Screen-print Back Graphic with Patch Application <br/>Made in China</p>"
+			},
+			{
+				"summary": "Size & fit",
+				"html": "<p><table dir='ltr' border='1' data-sheets-root='1' data-sheets-baot='1'><colgroup><col width='100' /><col width='100' /><col width='100' /><col width='100' /><colwidth='100'/><col width='100' /><col width='100' /><col width='100' /><col width='100' /></colgroup><tbody><tr><td colspan='2' rowspan='1'>Measurement (inches)</td><td>XS</td><td>S</td><td>M</td><td>L</td><td>XL</td><td>2XL</td><td>3XL</td></tr><tr><td colspan='2' rowspan='1'>Body Length</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr><tr><td colspan='2' rowspan='1'>Chest Width</td><td>22 1/2</td><td>23 1/2</td><td>24 1/2</td><td>25 1/2</td><td>26 1/2</td><td>27 1/2</td><td>28 1/2</td></tr><tr><td colspan='2' rowspan='1'>Sleeve Length <br />(From High Point Shoulder Seam)</td><td>21 1/2</td><td>22</td><td>22 1/2</td><td>23</td><td>23 1/2</td><td>24</td><td>24 1/2</td></tr></tbody></table></p>"
+			}
+		]
+	},
+	{
+		"id": "eAaSFyQuna",
+		"name": "Ski Trip 2027 Hat",
+		"price": 25.0,
+		"image": "/src/lib/assets/products/tshirt.jpg"
+	},
+	{
+		"id": "MgYnZ7Kvwp",
+		"name": "I Heart Bever T-Shirt",
+		"price": 35.0,
+		"image": "/src/lib/assets/products/tshirt.jpg",
+		"sizes": [
+			{
+				"id": "meYyZ1erVN",
+				"text": "XS"
+			},
+			{
+				"id": "v1Aj5EI8Kq",
+				"text": "S"
+			},
+			{
+				"id": "aBNZcLvITH",
+				"text": "M"
+			},
+			{
+				"id": "Y3pvWEYyVT",
+				"text": "L"
+			},
+			{
+				"id": "INA2NZD7ve",
+				"text": "XL"
+			},
+			{
+				"id": "D9A7VC9h09",
+				"text": "2XL"
+			},
+			{
+				"id": "SboCV0pXRO",
+				"text": "3XL"
+			}
+		],
+		"details": [
+			{
+				"summary": "Product Info",
+				"html": "<p>100% Cotton<br/>460gsm, Brushed Terry<br/>Vintage Washed <br/>Screen-print Back Graphic with Patch Application <br/>Made in China</p>"
+			},
+			{
+				"summary": "Size & fit",
+				"html": "<p><table dir='ltr' border='1' data-sheets-root='1' data-sheets-baot='1'><colgroup><col width='100' /><col width='100' /><col width='100' /><col width='100' /><colwidth='100'/><col width='100' /><col width='100' /><col width='100' /><col width='100' /></colgroup><tbody><tr><td colspan='2' rowspan='1'>Measurement (inches)</td><td>XS</td><td>S</td><td>M</td><td>L</td><td>XL</td><td>2XL</td><td>3XL</td></tr><tr><td colspan='2' rowspan='1'>Body Length</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr><tr><td colspan='2' rowspan='1'>Chest Width</td><td>22 1/2</td><td>23 1/2</td><td>24 1/2</td><td>25 1/2</td><td>26 1/2</td><td>27 1/2</td><td>28 1/2</td></tr><tr><td colspan='2' rowspan='1'>Sleeve Length <br />(From High Point Shoulder Seam)</td><td>21 1/2</td><td>22</td><td>22 1/2</td><td>23</td><td>23 1/2</td><td>24</td><td>24 1/2</td></tr></tbody></table></p>"
+			}
+		]
+	}
+]

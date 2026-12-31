@@ -3,7 +3,7 @@
 </script>
 
 <section>
-	<h1>Big {page.status}</h1>
+	<h1>Beeg {page.status}</h1>
 	<enhanced:img class="album" src="$lib/assets/misc/Big_chungus.webp" fetchpriority="high" alt="" />
 </section>
 
