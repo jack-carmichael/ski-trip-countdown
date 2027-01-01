@@ -37,7 +37,7 @@
 		"details": [
 			{
 				"summary": "Product Info",
-				"html": "<p>100% Cotton<br/>460gsm, Brushed Terry<br/>Vintage Washed <br/>Screen-print Back Graphic with Patch Application <br/>Made in China</p>"
+				"html": "<p>100% Cotton<br/>460gsm, Brushed Terry<br/>Vintage Washed <br/>Screen-print Back Graphic"
 			},
 			{
 				"summary": "Size & fit",
@@ -49,7 +49,17 @@
 		"id": "eAaSFyQuna",
 		"name": "Ski Trip 2027 Hat",
 		"price": 25.0,
-		"image": "/src/lib/assets/products/2027-hat.png"
+		"image": "/src/lib/assets/products/2027-hat.png",
+		"details": [
+			{
+				"summary": "Product Info",
+				"html": "<p>63% Polyester, 34% Cotton, 3% Spandex<br/>Machine Wash<br/>Imported<br/>Stretch Fitted Closure</p>"
+			},
+			{
+				"summary": "Size & fit",
+				"html": "<p>One size fits all</p>"
+			}
+		]
 	},
 	{
 		"id": "MgYnZ7Kvwp",
@@ -89,7 +99,7 @@
 		"details": [
 			{
 				"summary": "Product Info",
-				"html": "<p>100% Cotton<br/>460gsm, Brushed Terry<br/>Vintage Washed <br/>Screen-print Back Graphic with Patch Application <br/>Made in China</p>"
+				"html": "<p>100% Cotton<br/>460gsm, Brushed Terry<br/>Vintage Washed <br/>Screen-print Back Graphic"
 			},
 			{
 				"summary": "Size & fit",

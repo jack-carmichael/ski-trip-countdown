@@ -85,6 +85,20 @@
 	}
 
 	let paused = $state(true);
+	let loading = $state(false);
+
+	const simulateLag = (minMs = 200, maxMs = 1500) => {
+		const delay = Math.floor(Math.random() * (maxMs - minMs + 1)) + minMs;
+		return new Promise((resolve) => setTimeout(resolve, delay));
+	};
+
+	async function handleSubmit() {
+		loading = true;
+		await simulateLag();
+		loading = false;
+
+		paused = false;
+	}
 </script>
 
 {#if !Object.keys(cartItems).length}
@@ -111,8 +125,9 @@
 		<p><span>Subtotal</span><span>{subtotal}</span></p>
 		<button
 			onclick={() => {
-				paused = false;
-			}}>Checkout</button
+				handleSubmit();
+			}}
+			disabled={loading}>{loading ? 'Rolling...' : 'Checkout'}</button
 		>
 	</div>
 {/if}
@@ -177,6 +192,15 @@
 			cursor: pointer;
 			padding: 0.5rem 1rem;
 			width: 100%;
+
+			&:hover:not(:disabled) {
+				background: rgb(233, 233, 233);
+			}
+
+			&:disabled {
+				cursor: auto;
+				background: rgb(104, 104, 104);
+			}
 		}
 	}
 

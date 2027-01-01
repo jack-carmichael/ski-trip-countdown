@@ -25,10 +25,16 @@
 	);
 
 	let selected = $state();
-
-	function handleSubmit(e) {
+	let loading = $state(false);
+	const simulateLag = (minMs = 200, maxMs = 1500) => {
+		const delay = Math.floor(Math.random() * (maxMs - minMs + 1)) + minMs;
+		return new Promise((resolve) => setTimeout(resolve, delay));
+	};
+	async function handleSubmit(e) {
 		e.preventDefault();
-
+		loading = true;
+		await simulateLag();
+		loading = false;
 		if (selected) {
 			cart.push(selected.id);
 		} else {
@@ -50,11 +56,13 @@
 				</option>
 			{/each}
 		</select>
-		<button disabled={!selected} type="submit">Add to cart</button>
+		<button disabled={!selected || loading} type="submit"
+			>{loading ? 'Adding...' : 'Add to cart'}</button
+		>
 	</form>
 {:else}
 	<form onsubmit={handleSubmit}>
-		<button type="submit">Add to cart</button>
+		<button type="submit" disabled={loading}>{loading ? 'Adding...' : 'Add to cart'}</button>
 	</form>
 {/if}
 
@@ -88,6 +96,10 @@
 		border: 1px solid lightgray;
 		color: lightgray;
 		padding: 0.5rem 1rem;
+		cursor: pointer;
+	}
+
+	summary {
 		cursor: pointer;
 	}
 
