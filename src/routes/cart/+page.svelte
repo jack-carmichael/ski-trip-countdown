@@ -116,7 +116,10 @@
 		>
 	</div>
 {/if}
-<video src="/ski-trip-2027.mp4" bind:paused class={{ paused }}></video>
+
+<video src="/ski-trip-2027.mp4" bind:paused loop playsinline class={{ paused }}>
+	<track kind="captions" /></video
+>
 
 <style>
 	img {
@@ -182,11 +185,13 @@
 			display: none;
 		}
 
-		position: absolute;
-		top: 0;
-		left: 0;
-		height: 100vh;
-		width: 100vw;
-		object-fit: cover;
+		position: fixed;
+		top: 50%;
+		left: 50%;
+		min-width: 100%;
+		min-height: 100%;
+		width: auto;
+		height: auto;
+		transform: translateX(-50%) translateY(-50%);
 	}
 </style>

@@ -48,7 +48,7 @@
 		img {
 			width: 100%;
 			height: auto;
-			aspect-ratio: 1/ 1; /* Forces a widescreen ratio */
+			aspect-ratio: 1/ 1;
 		}
 
 		&:hover {
