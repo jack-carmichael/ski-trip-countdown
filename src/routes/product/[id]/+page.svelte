@@ -44,7 +44,7 @@
 </script>
 
 <img src={imageModules[product.image].img.src} alt={product.name} />
-<h1>{product.name}</h1>
+<h1>{@html product.name}</h1>
 <h2>${product.price}</h2>
 {#if product.sizes}
 	<form onsubmit={handleSubmit}>

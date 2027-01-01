@@ -107,7 +107,7 @@
 		<div class="cartItem">
 			<img src={imageModules[product.image].img.src} alt={product.name} />
 			<div class="right-panel">
-				<p>{product.name}</p>
+				<p>{@html product.name}</p>
 				<p>{product.size}</p>
 				<div class="footer">
 					<div class="actions">

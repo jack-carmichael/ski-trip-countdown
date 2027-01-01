@@ -27,7 +27,7 @@
 	{#each products as product}
 		<a href={`/product/${product.id}`} class="product">
 			<img src={imageModules[product.image].img.src} alt={product.name} />
-			<p>{product.name}</p>
+			<p>{@html product.name}</p>
 			<p>{formatPrice(product.price)}</p>
 		</a>
 	{/each}
