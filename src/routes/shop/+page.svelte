@@ -36,12 +36,8 @@
 <style>
 	.product-grid {
 		display: grid;
-		grid-template-columns: 1fr;
+		grid-template-columns: 1fr 1fr;
 		gap: 2rem;
-
-		@media screen and (min-width: 520px) {
-			grid-template-columns: 1fr 1fr;
-		}
 	}
 	.product {
 		border: 1px solid lightgrey;
@@ -52,6 +48,7 @@
 		img {
 			width: 100%;
 			height: auto;
+			aspect-ratio: 1/ 1; /* Forces a widescreen ratio */
 		}
 
 		&:hover {

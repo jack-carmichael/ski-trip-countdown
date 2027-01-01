@@ -55,7 +55,6 @@
 	const subtotal = $derived.by(() => {
 		let subtotal = 0;
 		Object.entries(cartItems).forEach(([id, item]) => {
-			console.log(item);
 			subtotal += item.count * item.price;
 		});
 		return new Intl.NumberFormat('en-US', {
@@ -84,6 +83,8 @@
 
 		return formatted;
 	}
+
+	let paused = $state(true);
 </script>
 
 {#if !Object.keys(cartItems).length}
@@ -108,9 +109,14 @@
 	{/each}
 	<div class="checkout">
 		<p><span>Subtotal</span><span>{subtotal}</span></p>
-		<button>Checkout</button>
+		<button
+			onclick={() => {
+				paused = false;
+			}}>Checkout</button
+		>
 	</div>
 {/if}
+<video src="/ski-trip-2027.mp4" bind:paused class={{ paused }}></video>
 
 <style>
 	img {
@@ -169,5 +175,18 @@
 			padding: 0.5rem 1rem;
 			width: 100%;
 		}
+	}
+
+	video {
+		&.paused {
+			display: none;
+		}
+
+		position: absolute;
+		top: 0;
+		left: 0;
+		height: 100vh;
+		width: 100vw;
+		object-fit: cover;
 	}
 </style>

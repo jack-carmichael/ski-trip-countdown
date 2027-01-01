@@ -38,7 +38,7 @@
 	:global body {
 		max-width: 500px;
 		margin: 0 auto;
-		padding: 0 32px;
+		padding: 0 16px;
 	}
 
 	nav {
