@@ -2,7 +2,7 @@
 	{
 		"id": "MuyvmtbOG7",
 		"name": "Ski Trip 2027 T-Shirt",
-		"price": 50.0,
+		"price": 20.0,
 		"image": "/src/lib/assets/products/2027-shirt.png",
 		"sizes": [
 			{
@@ -48,7 +48,7 @@
 	{
 		"id": "eAaSFyQuna",
 		"name": "Ski Trip 2027 Hat",
-		"price": 25.0,
+		"price": 15.0,
 		"image": "/src/lib/assets/products/2027-hat.png",
 		"details": [
 			{
@@ -64,7 +64,7 @@
 	{
 		"id": "MgYnZ7Kvwp",
 		"name": "I Heart Beaver T-Shirt",
-		"price": 35.0,
+		"price": 20.0,
 		"image": "/src/lib/assets/products/beaver-tshirt.jpg",
 		"sizes": [
 			{

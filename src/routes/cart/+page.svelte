@@ -96,7 +96,6 @@
 		loading = true;
 		await simulateLag();
 		loading = false;
-
 		paused = false;
 	}
 </script>
