@@ -20,18 +20,26 @@
 
 		return formatted;
 	}
+	let paused = $state(true);
+
+	async function handleSubmit(e) {
+		e.preventDefault();
+		paused = false;
+	}
 </script>
 
-<h1>Merch</h1>
 <div class="product-grid">
 	{#each products as product}
-		<a href={`/product/${product.id}`} class="product">
+		<a href={`/product/${product.id}`} onclick={handleSubmit} class="product">
 			<img src={imageModules[product.image].img.src} alt={product.name} />
 			<p>{@html product.name}</p>
 			<p>{formatPrice(product.price)}</p>
 		</a>
 	{/each}
 </div>
+<video src="/ski-trip-2027.mp4" bind:paused loop playsinline class={{ paused }}>
+	<track kind="captions" /></video
+>
 
 <style>
 	.product-grid {
@@ -56,5 +64,20 @@
 			color: white;
 			text-decoration: underline;
 		}
+	}
+
+	video {
+		&.paused {
+			display: none;
+		}
+
+		position: fixed;
+		top: 50%;
+		left: 50%;
+		min-width: 100%;
+		min-height: 100%;
+		width: auto;
+		height: auto;
+		transform: translateX(-50%) translateY(-50%);
 	}
 </style>
